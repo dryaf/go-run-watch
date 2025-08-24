@@ -1,0 +1,14 @@
+# Comments are ignored
+
+# Ignore directories by ending with a slash
+.git/
+vendor/
+tmp/
+dist/
+
+# Ignore files with a glob pattern
+*.log
+*.tmp
+
+# Ignore a specific file
+.env
